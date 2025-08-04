@@ -1,0 +1,2 @@
+data = import("testcases/data_no_header.csv"); 
+extern("plot","plt.scatter(data[0],data[1])");

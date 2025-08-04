@@ -1,0 +1,23 @@
+# External Function Tests
+# All results of function calls are stored in wizual_temp/result.txt
+
+# Basic math operations using Python's math module
+extern("math", "math.sqrt(25)");
+extern("math", "math.sin(3.14159)");
+extern("math", "math.cos(0)");
+
+# Array operations using NumPy
+arr = [1, 2, 3, 4, 5];
+extern("numpy", "np.mean(arr)");
+extern("numpy", "np.sum(arr)");
+extern("numpy", "np.std(arr)");
+
+# 2D array operations
+matrix = [[1, 2], [3, 4]];
+extern("numpy", "np.array(matrix)");
+extern("numpy", "np.transpose(matrix)");
+
+# Complex calculations
+x = 10;
+y = 20;
+z=extern("math", "math.hypot(x, y)");

@@ -1,0 +1,9 @@
+# Compute a simple expression and branch
+x = 5 * (2 + 3);
+if (x > 20) {
+    x = x + 10;
+    print(x);
+} else {
+    x = x - 10;
+    print(x);
+}

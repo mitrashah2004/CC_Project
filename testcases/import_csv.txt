@@ -1,0 +1,3 @@
+data = import("testcases/data_no_header.csv");    
+col1 = extern("math", "np.log(data[0])");
+print(col1[0]);

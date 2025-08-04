@@ -1,0 +1,25 @@
+# Build files
+build/
+*.o
+*.so
+*.a
+*.dylib
+
+# Generated lexer/parser files
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+# Executables
+wizuall
+
+# Temporary files
+wizual_temp/
+*.pyc
+__pycache__/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~ 

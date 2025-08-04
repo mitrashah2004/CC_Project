@@ -1,0 +1,15 @@
+# Basic Arithmetic and Variables Test
+x = 10;
+y = 20;
+z = x + y;  # Addition
+w = x * y;  # Multiplication
+v = y / x;  # Division
+u = y - x;  # Subtraction
+
+# Print results
+print(x);
+print(y);
+print(z);
+print(w);
+print(v);
+print(u); 
